@@ -1,0 +1,43 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Expo
+.expo/
+.expo-shared/
+
+# React Native
+android/
+ios/
+ios/Pods/
+
+# Gradle
+.gradle/
+
+# Build
+build/
+dist/
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+
+# Keystore and credentials
+*.keystore
+*.p8

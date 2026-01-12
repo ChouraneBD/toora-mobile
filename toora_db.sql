@@ -18,11 +18,11 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Base de données : `wheelsun_db`
+-- Base de données : `toora_db`
 --
-create database wheelsun_db;
+create database toora_db;
 
-use wheelsun_db;
+use toora_db;
 
 -- --------------------------------------------------------
 
@@ -232,7 +232,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `email`, `password`, `name`, `phone`, `created_at`, `updated_at`, `role`) VALUES
-(1, 'admin@wheelsun.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Admin Wheelsun', '+212600000000', '2025-12-10 07:34:02', '2025-12-19 21:33:32', 'admin'),
+(1, 'admin@toora.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Admin Toora', '+212600000000', '2025-12-10 07:34:02', '2025-12-19 21:33:32', 'admin'),
 (2, 'test@gmail.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Test', '06060606', '2025-12-10 08:02:32', '2025-12-19 22:21:42', 'admin'),
 (3, 'othmane@gmail.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Othmane', '0698080070', '2025-12-10 08:39:22', '2025-12-19 21:33:32', 'user'),
 (4, 'hay@gmail.com', '$2b$10$y50j/3LhtnkvWyMnxNqvmeGV3wtf9yZfA.yu070Was1eiBIjPeQIi', 'Hello', '000444', '2025-12-10 18:45:50', '2025-12-10 18:45:50', 'user'),
@@ -248,7 +248,7 @@ INSERT INTO `users` (`id`, `email`, `password`, `name`, `phone`, `created_at`, `
 (14, 'othmane1@gmail.com', '$2b$10$LcT3bvNELzEFRPRdYU3LqeEXSI7uVkmadMbQml7NgXa2afnxNUxDa', 'Othmane1', '040400457668', '2025-12-17 20:27:26', '2025-12-17 20:27:26', 'user'),
 (15, 'aya@gmail.com', '$2b$10$bP/ola57dkXlY.e9TE5kXeh0Gh7tIJx5mncLQ3LSgvGERKErwcWrS', 'Aya', '0000007070', '2025-12-19 13:35:31', '2025-12-19 13:35:31', 'user'),
 (16, 'admin@test.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Admin Test', '+212600000001', '2025-12-19 20:37:16', '2025-12-19 20:37:16', 'admin'),
-(17, 'superadmin@wheelsun.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Super Admin', '+212600000000', '2025-12-19 21:34:12', '2025-12-19 21:34:12', 'admin');
+(17, 'superadmin@toora.com', '$2b$10$ctRkghghf9bdfBfikxhEweKqzAzJmQ0EPgoLoaWZTY56c1I7dXg72', 'Super Admin', '+212600000000', '2025-12-19 21:34:12', '2025-12-19 21:34:12', 'admin');
 
 --
 -- Index pour les tables déchargées

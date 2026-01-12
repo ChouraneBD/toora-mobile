@@ -1,4 +1,4 @@
-// server.js - API Wheelsun Backend COMPLÈTE avec administration CORRIGÉE
+// server.js - API Toora Backend COMPLÈTE avec administration CORRIGÉE
 const express = require("express");
 const mysql = require("mysql2");
 const cors = require("cors");
@@ -434,7 +434,7 @@ function sendFallbackBikes(stationId, res) {
 // 1. RACINE - TEST API
 app.get("/", (req, res) => {
   res.json({
-    message: "🚀 API Wheelsun Backend",
+    message: "🚀 API Toora Backend",
     status: "online",
     version: "2.4.0",
     server_ip: SERVER_IP,

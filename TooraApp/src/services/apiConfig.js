@@ -49,7 +49,7 @@ export const detectBackendUrl = async () => {
       
       if (response.ok) {
         const data = await response.json();
-        if (data.message && data.message.includes('API Wheelsun')) {
+        if (data.message && data.message.includes('API Toora')) {
           console.log(`✅ Backend détecté: ${url}`);
           detectedUrl = url;
           detectionInProgress = false;
